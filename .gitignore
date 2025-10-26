@@ -1,0 +1,26 @@
+# Terraform files
+.terraform/
+*.tfstate
+*.tfstate.*
+.terraform.lock.hcl.backup
+crash.log
+override.tf
+override.tf.json
+.terraformrc
+
+# Sensitive files
+terraform.tfvars
+backend-config.hcl
+*.pem
+*.key
+account.json
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
